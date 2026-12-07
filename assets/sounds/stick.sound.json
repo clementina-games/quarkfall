@@ -1,0 +1,55 @@
+{
+ "format": "clementina-sound",
+ "version": 2,
+ "id": "sound:stick",
+ "name": "Stick",
+ "attack": 0,
+ "decay": 0,
+ "sustain": 15,
+ "release": 2,
+ "pan": 0,
+ "frames": [
+  {
+   "freq": 1200,
+   "volume": 200,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 2880,
+   "volume": 230,
+   "pulse": 128,
+   "wave": 16,
+   "gate": true
+  },
+  {
+   "freq": 2592,
+   "volume": 200,
+   "pulse": 128,
+   "wave": 16,
+   "gate": true
+  },
+  {
+   "freq": 2304,
+   "volume": 170,
+   "pulse": 128,
+   "wave": 16,
+   "gate": true
+  },
+  {
+   "freq": 2016,
+   "volume": 140,
+   "pulse": 128,
+   "wave": 16,
+   "gate": true
+  },
+  {
+   "freq": 1728,
+   "volume": 110,
+   "pulse": 128,
+   "wave": 16,
+   "gate": false
+  }
+ ]
+}

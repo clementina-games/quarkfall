@@ -1,0 +1,176 @@
+{
+ "format": "clementina-song",
+ "version": 1,
+ "id": "song:gameover",
+ "name": "GameOver",
+ "bpm": 110,
+ "stepsPerBeat": 4,
+ "beatsPerBar": 4,
+ "length": 32,
+ "voices": [
+  {
+   "pan": -10,
+   "notes": [
+    {
+     "step": 0,
+     "length": 4,
+     "pitch": 63,
+     "instrumentId": "instrument:lament"
+    },
+    {
+     "step": 4,
+     "length": 4,
+     "pitch": 62,
+     "instrumentId": "instrument:lament"
+    },
+    {
+     "step": 8,
+     "length": 4,
+     "pitch": 61,
+     "instrumentId": "instrument:lament"
+    },
+    {
+     "step": 12,
+     "length": 4,
+     "pitch": 60,
+     "instrumentId": "instrument:lament"
+    },
+    {
+     "step": 16,
+     "length": 4,
+     "pitch": 59,
+     "instrumentId": "instrument:lament"
+    },
+    {
+     "step": 20,
+     "length": 4,
+     "pitch": 55,
+     "instrumentId": "instrument:lament"
+    },
+    {
+     "step": 24,
+     "length": 8,
+     "pitch": 60,
+     "instrumentId": "instrument:lament"
+    }
+   ]
+  },
+  {
+   "pan": 18,
+   "notes": [
+    {
+     "step": 0,
+     "length": 4,
+     "pitch": 60,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 4,
+     "length": 4,
+     "pitch": 58,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 8,
+     "length": 4,
+     "pitch": 56,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 12,
+     "length": 4,
+     "pitch": 56,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 16,
+     "length": 4,
+     "pitch": 53,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 20,
+     "length": 4,
+     "pitch": 50,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 24,
+     "length": 8,
+     "pitch": 51,
+     "instrumentId": "instrument:saw-pad"
+    }
+   ]
+  },
+  {
+   "pan": 0,
+   "notes": [
+    {
+     "step": 0,
+     "length": 4,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 4,
+     "length": 4,
+     "pitch": 34,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 8,
+     "length": 4,
+     "pitch": 32,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 12,
+     "length": 4,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 16,
+     "length": 8,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 24,
+     "length": 8,
+     "pitch": 24,
+     "instrumentId": "instrument:bass"
+    }
+   ]
+  },
+  {
+   "pan": -18,
+   "notes": [
+    {
+     "step": 0,
+     "length": 8,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 8,
+     "length": 8,
+     "pitch": 40,
+     "instrumentId": "instrument:tom"
+    },
+    {
+     "step": 16,
+     "length": 8,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 24,
+     "length": 8,
+     "pitch": 44,
+     "instrumentId": "instrument:crash"
+    }
+   ]
+  }
+ ]
+}

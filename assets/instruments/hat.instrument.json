@@ -1,0 +1,13 @@
+{
+  "format": "clementina-instrument",
+  "version": 2,
+  "id": "instrument:hat",
+  "name": "Hat",
+  "wave": 128,
+  "pulse": 128,
+  "attack": 0,
+  "decay": 1,
+  "sustain": 0,
+  "release": 1,
+  "volume": 90
+}

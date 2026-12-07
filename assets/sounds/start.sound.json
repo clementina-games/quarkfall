@@ -1,0 +1,139 @@
+{
+ "format": "clementina-sound",
+ "version": 2,
+ "id": "sound:start",
+ "name": "Start",
+ "attack": 0,
+ "decay": 0,
+ "sustain": 15,
+ "release": 3,
+ "pan": 0,
+ "frames": [
+  {
+   "freq": 12544,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 12544,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 12544,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 16744,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 16744,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 16744,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 21096,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 21096,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 21096,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 200,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 170,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 140,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 110,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 80,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 50,
+   "pulse": 64,
+   "wave": 64,
+   "gate": false
+  }
+ ]
+}

@@ -1,0 +1,181 @@
+{
+ "format": "clementina-sound",
+ "version": 2,
+ "id": "sound:clear",
+ "name": "Clear",
+ "attack": 0,
+ "decay": 0,
+ "sustain": 15,
+ "release": 3,
+ "pan": 0,
+ "frames": [
+  {
+   "freq": 16744,
+   "volume": 210,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 16845,
+   "volume": 210,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 21096,
+   "volume": 204,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 21223,
+   "volume": 204,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 198,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25238,
+   "volume": 198,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 33488,
+   "volume": 192,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 33689,
+   "volume": 192,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 21096,
+   "volume": 186,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 21223,
+   "volume": 186,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 180,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25238,
+   "volume": 180,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 33488,
+   "volume": 174,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 33689,
+   "volume": 174,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 42192,
+   "volume": 168,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 42445,
+   "volume": 168,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25088,
+   "volume": 162,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 25238,
+   "volume": 162,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 33488,
+   "volume": 156,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 33689,
+   "volume": 156,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 42192,
+   "volume": 150,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 42445,
+   "volume": 150,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 50175,
+   "volume": 144,
+   "pulse": 32,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 50476,
+   "volume": 144,
+   "pulse": 64,
+   "wave": 64,
+   "gate": true
+  }
+ ]
+}

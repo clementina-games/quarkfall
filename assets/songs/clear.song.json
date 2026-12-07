@@ -1,0 +1,236 @@
+{
+ "format": "clementina-song",
+ "version": 1,
+ "id": "song:clear",
+ "name": "Clear",
+ "bpm": 150,
+ "stepsPerBeat": 4,
+ "beatsPerBar": 4,
+ "length": 28,
+ "voices": [
+  {
+   "pan": -12,
+   "notes": [
+    {
+     "step": 0,
+     "length": 2,
+     "pitch": 60,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 2,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 4,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 6,
+     "length": 4,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 10,
+     "length": 2,
+     "pitch": 68,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 12,
+     "length": 2,
+     "pitch": 70,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 14,
+     "length": 12,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    }
+   ]
+  },
+  {
+   "pan": 20,
+   "notes": [
+    {
+     "step": 0,
+     "length": 2,
+     "pitch": 52,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 2,
+     "length": 2,
+     "pitch": 55,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 4,
+     "length": 2,
+     "pitch": 60,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 6,
+     "length": 4,
+     "pitch": 67,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 10,
+     "length": 2,
+     "pitch": 63,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 12,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 14,
+     "length": 12,
+     "pitch": 64,
+     "instrumentId": "instrument:bell"
+    }
+   ]
+  },
+  {
+   "pan": 0,
+   "notes": [
+    {
+     "step": 0,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 2,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 4,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 6,
+     "length": 4,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 10,
+     "length": 2,
+     "pitch": 32,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 12,
+     "length": 2,
+     "pitch": 34,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 14,
+     "length": 12,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    }
+   ]
+  },
+  {
+   "pan": -20,
+   "notes": [
+    {
+     "step": 0,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 1,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 2,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 3,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 4,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 5,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 6,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 7,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 8,
+     "length": 2,
+     "pitch": 44,
+     "instrumentId": "instrument:crash"
+    },
+    {
+     "step": 10,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 12,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 14,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 16,
+     "length": 12,
+     "pitch": 44,
+     "instrumentId": "instrument:crash"
+    }
+   ]
+  }
+ ]
+}

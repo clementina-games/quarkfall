@@ -1,0 +1,6921 @@
+{
+ "format": "clementina-song",
+ "version": 1,
+ "id": "song:title",
+ "name": "Title",
+ "bpm": 144,
+ "stepsPerBeat": 4,
+ "beatsPerBar": 4,
+ "length": 576,
+ "loopStart": 64,
+ "voices": [
+  {
+   "pan": -12,
+   "notes": [
+    {
+     "step": 0,
+     "length": 2,
+     "pitch": 60,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 2,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 3,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 4,
+     "length": 4,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 8,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 10,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 12,
+     "length": 4,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 16,
+     "length": 4,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 20,
+     "length": 4,
+     "pitch": 75,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 24,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 26,
+     "length": 2,
+     "pitch": 68,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 28,
+     "length": 4,
+     "pitch": 63,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 32,
+     "length": 4,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 36,
+     "length": 4,
+     "pitch": 77,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 40,
+     "length": 2,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 42,
+     "length": 2,
+     "pitch": 70,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 44,
+     "length": 4,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 48,
+     "length": 4,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 52,
+     "length": 4,
+     "pitch": 71,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 56,
+     "length": 4,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 60,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 62,
+     "length": 2,
+     "pitch": 59,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 64,
+     "length": 2,
+     "pitch": 55,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 66,
+     "length": 2,
+     "pitch": 60,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 68,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 70,
+     "length": 6,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 76,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 78,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 80,
+     "length": 4,
+     "pitch": 71,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 84,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 86,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 88,
+     "length": 4,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 92,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 94,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 96,
+     "length": 3,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 99,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 100,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 102,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 104,
+     "length": 4,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 108,
+     "length": 4,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 112,
+     "length": 6,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 118,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 120,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 122,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 124,
+     "length": 4,
+     "pitch": 59,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 128,
+     "length": 2,
+     "pitch": 57,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 130,
+     "length": 2,
+     "pitch": 60,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 132,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 134,
+     "length": 6,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 140,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 142,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 144,
+     "length": 4,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 148,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 150,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 152,
+     "length": 4,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 156,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 158,
+     "length": 2,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 160,
+     "length": 3,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 163,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 164,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 166,
+     "length": 2,
+     "pitch": 66,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 168,
+     "length": 4,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 172,
+     "length": 4,
+     "pitch": 66,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 176,
+     "length": 8,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 184,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 186,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 188,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 190,
+     "length": 2,
+     "pitch": 59,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 192,
+     "length": 2,
+     "pitch": 55,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 194,
+     "length": 2,
+     "pitch": 60,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 196,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 198,
+     "length": 6,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 204,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 206,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 208,
+     "length": 4,
+     "pitch": 71,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 212,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 214,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 216,
+     "length": 4,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 220,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 222,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 224,
+     "length": 3,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 227,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 228,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 230,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 232,
+     "length": 4,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 236,
+     "length": 4,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 240,
+     "length": 6,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 246,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 248,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 250,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 252,
+     "length": 4,
+     "pitch": 59,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 256,
+     "length": 2,
+     "pitch": 57,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 258,
+     "length": 2,
+     "pitch": 60,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 260,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 262,
+     "length": 6,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 268,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 270,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 272,
+     "length": 4,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 276,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 278,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 280,
+     "length": 4,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 284,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 286,
+     "length": 2,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 288,
+     "length": 3,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 291,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 292,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 294,
+     "length": 2,
+     "pitch": 66,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 296,
+     "length": 4,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 300,
+     "length": 4,
+     "pitch": 66,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 304,
+     "length": 6,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 310,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 312,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 314,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 316,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 318,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 320,
+     "length": 4,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 324,
+     "length": 4,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 328,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 330,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 332,
+     "length": 4,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 336,
+     "length": 4,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 340,
+     "length": 4,
+     "pitch": 71,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 344,
+     "length": 4,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 348,
+     "length": 4,
+     "pitch": 71,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 352,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 354,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 356,
+     "length": 4,
+     "pitch": 71,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 360,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 362,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 364,
+     "length": 4,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 368,
+     "length": 12,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 382,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 384,
+     "length": 4,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 388,
+     "length": 4,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 392,
+     "length": 4,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 396,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 398,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 400,
+     "length": 4,
+     "pitch": 71,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 404,
+     "length": 2,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 406,
+     "length": 2,
+     "pitch": 71,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 408,
+     "length": 4,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 412,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 414,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 416,
+     "length": 4,
+     "pitch": 68,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 420,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 422,
+     "length": 6,
+     "pitch": 75,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 428,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 430,
+     "length": 2,
+     "pitch": 68,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 432,
+     "length": 4,
+     "pitch": 70,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 436,
+     "length": 2,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 438,
+     "length": 2,
+     "pitch": 70,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 440,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 442,
+     "length": 2,
+     "pitch": 70,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 444,
+     "length": 2,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 446,
+     "length": 2,
+     "pitch": 77,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 448,
+     "length": 6,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 454,
+     "length": 2,
+     "pitch": 71,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 456,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 458,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 460,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 462,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 464,
+     "length": 4,
+     "pitch": 71,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 468,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 470,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 472,
+     "length": 4,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 476,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 478,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 480,
+     "length": 3,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 483,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 484,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 486,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 488,
+     "length": 4,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 492,
+     "length": 4,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 496,
+     "length": 6,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 502,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 504,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 506,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 508,
+     "length": 4,
+     "pitch": 59,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 512,
+     "length": 2,
+     "pitch": 57,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 514,
+     "length": 2,
+     "pitch": 60,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 516,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 518,
+     "length": 6,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 524,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 526,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 528,
+     "length": 4,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 532,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 534,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 536,
+     "length": 4,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 540,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 542,
+     "length": 2,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 544,
+     "length": 3,
+     "pitch": 74,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 547,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 548,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 550,
+     "length": 2,
+     "pitch": 66,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 552,
+     "length": 4,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 556,
+     "length": 4,
+     "pitch": 66,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 560,
+     "length": 8,
+     "pitch": 67,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 568,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 570,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 572,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:lead"
+    },
+    {
+     "step": 574,
+     "length": 2,
+     "pitch": 59,
+     "instrumentId": "instrument:lead"
+    }
+   ]
+  },
+  {
+   "pan": 24,
+   "notes": [
+    {
+     "step": 0,
+     "length": 2,
+     "pitch": 52,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 2,
+     "length": 1,
+     "pitch": 52,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 3,
+     "length": 1,
+     "pitch": 52,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 4,
+     "length": 4,
+     "pitch": 60,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 8,
+     "length": 2,
+     "pitch": 55,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 10,
+     "length": 2,
+     "pitch": 60,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 12,
+     "length": 4,
+     "pitch": 64,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 16,
+     "length": 4,
+     "pitch": 68,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 20,
+     "length": 4,
+     "pitch": 72,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 24,
+     "length": 2,
+     "pitch": 68,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 26,
+     "length": 2,
+     "pitch": 63,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 28,
+     "length": 4,
+     "pitch": 60,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 32,
+     "length": 4,
+     "pitch": 70,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 36,
+     "length": 4,
+     "pitch": 74,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 40,
+     "length": 2,
+     "pitch": 70,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 42,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 44,
+     "length": 4,
+     "pitch": 62,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 48,
+     "length": 4,
+     "pitch": 71,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 52,
+     "length": 4,
+     "pitch": 67,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 56,
+     "length": 4,
+     "pitch": 62,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 60,
+     "length": 2,
+     "pitch": 59,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 62,
+     "length": 2,
+     "pitch": 55,
+     "instrumentId": "instrument:bell"
+    },
+    {
+     "step": 64,
+     "length": 2,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 66,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 68,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 70,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 72,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 74,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 76,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 78,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 80,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 82,
+     "length": 2,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 84,
+     "length": 2,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 86,
+     "length": 2,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 88,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 90,
+     "length": 2,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 92,
+     "length": 2,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 94,
+     "length": 2,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 96,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 98,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 100,
+     "length": 2,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 102,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 104,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 106,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 108,
+     "length": 2,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 110,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 112,
+     "length": 2,
+     "pitch": 55,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 114,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 116,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 118,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 120,
+     "length": 2,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 122,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 124,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 126,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 128,
+     "length": 2,
+     "pitch": 57,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 130,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 132,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 134,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 136,
+     "length": 2,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 138,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 140,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 142,
+     "length": 2,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 144,
+     "length": 2,
+     "pitch": 65,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 146,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 148,
+     "length": 2,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 150,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 152,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 154,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 156,
+     "length": 2,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 158,
+     "length": 2,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 160,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 162,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 164,
+     "length": 2,
+     "pitch": 74,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 166,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 168,
+     "length": 2,
+     "pitch": 66,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 170,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 172,
+     "length": 2,
+     "pitch": 74,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 174,
+     "length": 2,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 176,
+     "length": 2,
+     "pitch": 55,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 178,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 180,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 182,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 184,
+     "length": 2,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 186,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 188,
+     "length": 2,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 190,
+     "length": 2,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 192,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 193,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 194,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 195,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 196,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 197,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 198,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 199,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 200,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 201,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 202,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 203,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 204,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 205,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 206,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 207,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 208,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 209,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 210,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 211,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 212,
+     "length": 1,
+     "pitch": 79,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 213,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 214,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 215,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 216,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 217,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 218,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 219,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 220,
+     "length": 1,
+     "pitch": 79,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 221,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 222,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 223,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 224,
+     "length": 1,
+     "pitch": 65,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 225,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 226,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 227,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 228,
+     "length": 1,
+     "pitch": 81,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 229,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 230,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 231,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 232,
+     "length": 1,
+     "pitch": 65,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 233,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 234,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 235,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 236,
+     "length": 1,
+     "pitch": 81,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 237,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 238,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 239,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 240,
+     "length": 1,
+     "pitch": 55,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 241,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 242,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 243,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 244,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 245,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 246,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 247,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 248,
+     "length": 1,
+     "pitch": 55,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 249,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 250,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 251,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 252,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 253,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 254,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 255,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 256,
+     "length": 1,
+     "pitch": 57,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 257,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 258,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 259,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 260,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 261,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 262,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 263,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 264,
+     "length": 1,
+     "pitch": 57,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 265,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 266,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 267,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 268,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 269,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 270,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 271,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 272,
+     "length": 1,
+     "pitch": 65,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 273,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 274,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 275,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 276,
+     "length": 1,
+     "pitch": 81,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 277,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 278,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 279,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 280,
+     "length": 1,
+     "pitch": 65,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 281,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 282,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 283,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 284,
+     "length": 1,
+     "pitch": 81,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 285,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 286,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 287,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 288,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 289,
+     "length": 1,
+     "pitch": 66,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 290,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 291,
+     "length": 1,
+     "pitch": 74,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 292,
+     "length": 1,
+     "pitch": 78,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 293,
+     "length": 1,
+     "pitch": 74,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 294,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 295,
+     "length": 1,
+     "pitch": 66,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 296,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 297,
+     "length": 1,
+     "pitch": 66,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 298,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 299,
+     "length": 1,
+     "pitch": 74,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 300,
+     "length": 1,
+     "pitch": 78,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 301,
+     "length": 1,
+     "pitch": 74,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 302,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 303,
+     "length": 1,
+     "pitch": 66,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 304,
+     "length": 1,
+     "pitch": 55,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 305,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 306,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 307,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 308,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 309,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 310,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 311,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 312,
+     "length": 1,
+     "pitch": 55,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 313,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 314,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 315,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 316,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 317,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 318,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 319,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 320,
+     "length": 8,
+     "pitch": 57,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 328,
+     "length": 8,
+     "pitch": 60,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 336,
+     "length": 8,
+     "pitch": 59,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 344,
+     "length": 8,
+     "pitch": 62,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 352,
+     "length": 8,
+     "pitch": 67,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 360,
+     "length": 8,
+     "pitch": 71,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 368,
+     "length": 8,
+     "pitch": 60,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 376,
+     "length": 8,
+     "pitch": 64,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 384,
+     "length": 8,
+     "pitch": 65,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 392,
+     "length": 8,
+     "pitch": 69,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 400,
+     "length": 8,
+     "pitch": 59,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 408,
+     "length": 8,
+     "pitch": 62,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 416,
+     "length": 8,
+     "pitch": 60,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 424,
+     "length": 8,
+     "pitch": 63,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 432,
+     "length": 8,
+     "pitch": 62,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 440,
+     "length": 8,
+     "pitch": 65,
+     "instrumentId": "instrument:saw-pad"
+    },
+    {
+     "step": 448,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 449,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 450,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 451,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 452,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 453,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 454,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 455,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 456,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 457,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 458,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 459,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 460,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 461,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 462,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 463,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 464,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 465,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 466,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 467,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 468,
+     "length": 1,
+     "pitch": 79,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 469,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 470,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 471,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 472,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 473,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 474,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 475,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 476,
+     "length": 1,
+     "pitch": 79,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 477,
+     "length": 1,
+     "pitch": 76,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 478,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 479,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 480,
+     "length": 1,
+     "pitch": 65,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 481,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 482,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 483,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 484,
+     "length": 1,
+     "pitch": 81,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 485,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 486,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 487,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 488,
+     "length": 1,
+     "pitch": 65,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 489,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 490,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 491,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 492,
+     "length": 1,
+     "pitch": 81,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 493,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 494,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 495,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 496,
+     "length": 1,
+     "pitch": 55,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 497,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 498,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 499,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 500,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 501,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 502,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 503,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 504,
+     "length": 1,
+     "pitch": 55,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 505,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 506,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 507,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 508,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 509,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 510,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 511,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 512,
+     "length": 1,
+     "pitch": 57,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 513,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 514,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 515,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 516,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 517,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 518,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 519,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 520,
+     "length": 1,
+     "pitch": 57,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 521,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 522,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 523,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 524,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 525,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 526,
+     "length": 1,
+     "pitch": 64,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 527,
+     "length": 1,
+     "pitch": 60,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 528,
+     "length": 1,
+     "pitch": 65,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 529,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 530,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 531,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 532,
+     "length": 1,
+     "pitch": 81,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 533,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 534,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 535,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 536,
+     "length": 1,
+     "pitch": 65,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 537,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 538,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 539,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 540,
+     "length": 1,
+     "pitch": 81,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 541,
+     "length": 1,
+     "pitch": 77,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 542,
+     "length": 1,
+     "pitch": 72,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 543,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 544,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 545,
+     "length": 1,
+     "pitch": 66,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 546,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 547,
+     "length": 1,
+     "pitch": 74,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 548,
+     "length": 1,
+     "pitch": 78,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 549,
+     "length": 1,
+     "pitch": 74,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 550,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 551,
+     "length": 1,
+     "pitch": 66,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 552,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 553,
+     "length": 1,
+     "pitch": 66,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 554,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 555,
+     "length": 1,
+     "pitch": 74,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 556,
+     "length": 1,
+     "pitch": 78,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 557,
+     "length": 1,
+     "pitch": 74,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 558,
+     "length": 1,
+     "pitch": 69,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 559,
+     "length": 1,
+     "pitch": 66,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 560,
+     "length": 1,
+     "pitch": 55,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 561,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 562,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 563,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 564,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 565,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 566,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 567,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 568,
+     "length": 1,
+     "pitch": 55,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 569,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 570,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 571,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 572,
+     "length": 1,
+     "pitch": 71,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 573,
+     "length": 1,
+     "pitch": 67,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 574,
+     "length": 1,
+     "pitch": 62,
+     "instrumentId": "instrument:arp"
+    },
+    {
+     "step": 575,
+     "length": 1,
+     "pitch": 59,
+     "instrumentId": "instrument:arp"
+    }
+   ]
+  },
+  {
+   "pan": 0,
+   "notes": [
+    {
+     "step": 0,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 2,
+     "length": 1,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 3,
+     "length": 1,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 4,
+     "length": 4,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 8,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 10,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 12,
+     "length": 4,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 16,
+     "length": 2,
+     "pitch": 32,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 18,
+     "length": 1,
+     "pitch": 32,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 19,
+     "length": 1,
+     "pitch": 32,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 20,
+     "length": 4,
+     "pitch": 32,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 24,
+     "length": 2,
+     "pitch": 32,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 26,
+     "length": 2,
+     "pitch": 32,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 28,
+     "length": 4,
+     "pitch": 32,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 32,
+     "length": 2,
+     "pitch": 34,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 34,
+     "length": 1,
+     "pitch": 34,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 35,
+     "length": 1,
+     "pitch": 34,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 36,
+     "length": 4,
+     "pitch": 34,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 40,
+     "length": 2,
+     "pitch": 34,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 42,
+     "length": 2,
+     "pitch": 34,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 44,
+     "length": 4,
+     "pitch": 34,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 48,
+     "length": 4,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 52,
+     "length": 4,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 56,
+     "length": 4,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 60,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 62,
+     "length": 2,
+     "pitch": 35,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 64,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 66,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 68,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 70,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 72,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 74,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 76,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 78,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 80,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 82,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 84,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 86,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 88,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 90,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 92,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 94,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 96,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 98,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 100,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 102,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 104,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 106,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 108,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 110,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 112,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 114,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 116,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 118,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 120,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 122,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 124,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 126,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 128,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 130,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 132,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 134,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 136,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 138,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 140,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 142,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 144,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 146,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 148,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 150,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 152,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 154,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 156,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 158,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 160,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 162,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 164,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 166,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 168,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 170,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 172,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 174,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 176,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 178,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 180,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 182,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 184,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 186,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 188,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 190,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 192,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 194,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 196,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 198,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 200,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 202,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 204,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 206,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 208,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 210,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 212,
+     "length": 2,
+     "pitch": 35,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 214,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 216,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 218,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 220,
+     "length": 2,
+     "pitch": 35,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 222,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 224,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 226,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 228,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 230,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 232,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 234,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 236,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 238,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 240,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 242,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 244,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 246,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 248,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 250,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 252,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 254,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 256,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 258,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 260,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 262,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 264,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 266,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 268,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 270,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 272,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 274,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 276,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 278,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 280,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 282,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 284,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 286,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 288,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 290,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 292,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 294,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 296,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 298,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 300,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 302,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 304,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 306,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 308,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 310,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 312,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 314,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 316,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 318,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 320,
+     "length": 6,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 326,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 328,
+     "length": 4,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 332,
+     "length": 4,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 336,
+     "length": 6,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 342,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 344,
+     "length": 4,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 348,
+     "length": 4,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 352,
+     "length": 6,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 358,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 360,
+     "length": 4,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 364,
+     "length": 4,
+     "pitch": 35,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 368,
+     "length": 6,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 374,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 376,
+     "length": 4,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 380,
+     "length": 4,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 384,
+     "length": 6,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 390,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 392,
+     "length": 4,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 396,
+     "length": 4,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 400,
+     "length": 6,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 406,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 408,
+     "length": 4,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 412,
+     "length": 4,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 416,
+     "length": 6,
+     "pitch": 32,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 422,
+     "length": 2,
+     "pitch": 32,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 424,
+     "length": 4,
+     "pitch": 44,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 428,
+     "length": 4,
+     "pitch": 39,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 432,
+     "length": 6,
+     "pitch": 34,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 438,
+     "length": 2,
+     "pitch": 34,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 440,
+     "length": 4,
+     "pitch": 46,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 444,
+     "length": 4,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 448,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 450,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 452,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 454,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 456,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 458,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 460,
+     "length": 2,
+     "pitch": 36,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 462,
+     "length": 2,
+     "pitch": 48,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 464,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 466,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 468,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 470,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 472,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 474,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 476,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 478,
+     "length": 2,
+     "pitch": 40,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 480,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 482,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 484,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 486,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 488,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 490,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 492,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 494,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 496,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 498,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 500,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 502,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 504,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 506,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 508,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 510,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 512,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 514,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 516,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 518,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 520,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 522,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 524,
+     "length": 2,
+     "pitch": 33,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 526,
+     "length": 2,
+     "pitch": 45,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 528,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 530,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 532,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 534,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 536,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 538,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 540,
+     "length": 2,
+     "pitch": 29,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 542,
+     "length": 2,
+     "pitch": 41,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 544,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 546,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 548,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 550,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 552,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 554,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 556,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 558,
+     "length": 2,
+     "pitch": 50,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 560,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 562,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 564,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 566,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 568,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 570,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 572,
+     "length": 2,
+     "pitch": 31,
+     "instrumentId": "instrument:bass"
+    },
+    {
+     "step": 574,
+     "length": 2,
+     "pitch": 43,
+     "instrumentId": "instrument:bass"
+    }
+   ]
+  },
+  {
+   "pan": -24,
+   "notes": [
+    {
+     "step": 0,
+     "length": 2,
+     "pitch": 44,
+     "instrumentId": "instrument:crash"
+    },
+    {
+     "step": 2,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 3,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 4,
+     "length": 4,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 8,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 10,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 12,
+     "length": 4,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 16,
+     "length": 4,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 20,
+     "length": 4,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 24,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 26,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 28,
+     "length": 4,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 32,
+     "length": 4,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 36,
+     "length": 4,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 40,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 42,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 44,
+     "length": 4,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 48,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 50,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 52,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 54,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 56,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 57,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 58,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 59,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 60,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 61,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 62,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 63,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 64,
+     "length": 2,
+     "pitch": 44,
+     "instrumentId": "instrument:crash"
+    },
+    {
+     "step": 66,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 68,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 70,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 72,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 74,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 76,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 78,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 79,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 80,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 82,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 84,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 86,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 88,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 90,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 92,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 94,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 95,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 96,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 98,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 100,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 102,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 104,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 106,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 108,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 110,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 111,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 112,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 114,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 116,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 118,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 120,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 122,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 124,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 126,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 127,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 128,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 130,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 132,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 134,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 136,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 138,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 140,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 142,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 143,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 144,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 146,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 148,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 150,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 152,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 154,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 156,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 158,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 159,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 160,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 162,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 164,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 166,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 168,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 170,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 172,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 174,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 175,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 176,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 178,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 180,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 182,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 184,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 186,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 188,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 189,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 190,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 191,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 192,
+     "length": 2,
+     "pitch": 44,
+     "instrumentId": "instrument:crash"
+    },
+    {
+     "step": 194,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 195,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 196,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 198,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 200,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 202,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 203,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 204,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 206,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 207,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 208,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 210,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 211,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 212,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 214,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 216,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 218,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 219,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 220,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 222,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 223,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 224,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 226,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 227,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 228,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 230,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 232,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 234,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 235,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 236,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 238,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 239,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 240,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 242,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 243,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 244,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 246,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 248,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 250,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 251,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 252,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 254,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 255,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 256,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 258,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 259,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 260,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 262,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 264,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 266,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 267,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 268,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 270,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 271,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 272,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 274,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 275,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 276,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 278,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 280,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 282,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 283,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 284,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 286,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 287,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 288,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 290,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 291,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 292,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 294,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 296,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 298,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 299,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 300,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 302,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 303,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 304,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 306,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 308,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 310,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 312,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 313,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 314,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 315,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 316,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 317,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 318,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 319,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 320,
+     "length": 2,
+     "pitch": 44,
+     "instrumentId": "instrument:crash"
+    },
+    {
+     "step": 322,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 324,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 326,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 328,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 330,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 332,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 333,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 334,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 336,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 338,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 340,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 342,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 344,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 346,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 348,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 349,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 350,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 352,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 354,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 356,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 358,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 360,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 362,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 364,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 365,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 366,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 368,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 370,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 372,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 374,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 376,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 378,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 380,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 381,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 382,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 384,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 386,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 388,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 390,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 392,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 394,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 396,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 397,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 398,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 400,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 402,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 404,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 406,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 408,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 410,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 412,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 413,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 414,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 416,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 418,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 420,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 422,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 424,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 426,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 428,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 429,
+     "length": 1,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 430,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 432,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 434,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 436,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 438,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 440,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 441,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 442,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 443,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 444,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 445,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 446,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 447,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 448,
+     "length": 2,
+     "pitch": 44,
+     "instrumentId": "instrument:crash"
+    },
+    {
+     "step": 450,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 452,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 454,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 456,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 458,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 460,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 462,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 463,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 464,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 466,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 468,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 470,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 472,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 474,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 476,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 478,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 479,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 480,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 482,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 484,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 486,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 488,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 490,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 492,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 494,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 495,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 496,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 498,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 500,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 502,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 504,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 506,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 508,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 510,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 511,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 512,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 514,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 516,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 518,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 520,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 522,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 524,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 526,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 527,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 528,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 530,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 532,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 534,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 536,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 538,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 540,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 542,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 543,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 544,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 546,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 548,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 550,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 552,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 554,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 556,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 558,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 559,
+     "length": 1,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 560,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 562,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 564,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 566,
+     "length": 2,
+     "pitch": 47,
+     "instrumentId": "instrument:hat"
+    },
+    {
+     "step": 568,
+     "length": 2,
+     "pitch": 28,
+     "instrumentId": "instrument:kick"
+    },
+    {
+     "step": 570,
+     "length": 2,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 572,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 573,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 574,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    },
+    {
+     "step": 575,
+     "length": 1,
+     "pitch": 38,
+     "instrumentId": "instrument:snare"
+    }
+   ]
+  }
+ ]
+}

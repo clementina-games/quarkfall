@@ -1,0 +1,181 @@
+{
+ "format": "clementina-sound",
+ "version": 2,
+ "id": "sound:warn",
+ "name": "Warn",
+ "attack": 0,
+ "decay": 0,
+ "sustain": 15,
+ "release": 1,
+ "pan": 0,
+ "frames": [
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": false
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": false
+  },
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 14080,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": false
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 18800,
+   "volume": 180,
+   "pulse": 128,
+   "wave": 64,
+   "gate": false
+  }
+ ]
+}

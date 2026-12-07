@@ -1,0 +1,69 @@
+{
+ "format": "clementina-sound",
+ "version": 2,
+ "id": "sound:shoot",
+ "name": "Shoot",
+ "attack": 0,
+ "decay": 0,
+ "sustain": 15,
+ "release": 1,
+ "pan": 0,
+ "frames": [
+  {
+   "freq": 6400,
+   "volume": 220,
+   "pulse": 128,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 8192,
+   "volume": 202,
+   "pulse": 116,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 10486,
+   "volume": 184,
+   "pulse": 104,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 13422,
+   "volume": 166,
+   "pulse": 92,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 17180,
+   "volume": 148,
+   "pulse": 80,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 21990,
+   "volume": 130,
+   "pulse": 68,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 28147,
+   "volume": 112,
+   "pulse": 56,
+   "wave": 64,
+   "gate": true
+  },
+  {
+   "freq": 36029,
+   "volume": 94,
+   "pulse": 44,
+   "wave": 64,
+   "gate": false
+  }
+ ]
+}

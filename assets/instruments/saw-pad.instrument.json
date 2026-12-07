@@ -1,0 +1,13 @@
+{
+  "format": "clementina-instrument",
+  "version": 2,
+  "id": "instrument:saw-pad",
+  "name": "SawPad",
+  "wave": 32,
+  "pulse": 128,
+  "attack": 1,
+  "decay": 6,
+  "sustain": 8,
+  "release": 4,
+  "volume": 80
+}

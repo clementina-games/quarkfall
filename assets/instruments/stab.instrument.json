@@ -1,0 +1,13 @@
+{
+  "format": "clementina-instrument",
+  "version": 2,
+  "id": "instrument:stab",
+  "name": "Stab",
+  "wave": 64,
+  "pulse": 48,
+  "attack": 0,
+  "decay": 2,
+  "sustain": 0,
+  "release": 1,
+  "volume": 120
+}

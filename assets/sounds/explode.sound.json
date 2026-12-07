@@ -1,0 +1,293 @@
+{
+ "format": "clementina-sound",
+ "version": 2,
+ "id": "sound:explode",
+ "name": "Explode",
+ "attack": 0,
+ "decay": 0,
+ "sustain": 15,
+ "release": 5,
+ "pan": 0,
+ "frames": [
+  {
+   "freq": 3600,
+   "volume": 255,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 3348,
+   "volume": 245,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 3114,
+   "volume": 236,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 2896,
+   "volume": 226,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 2693,
+   "volume": 217,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 2504,
+   "volume": 208,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 2329,
+   "volume": 199,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 2166,
+   "volume": 191,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 2014,
+   "volume": 182,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 1874,
+   "volume": 173,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 1742,
+   "volume": 165,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 1620,
+   "volume": 157,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 1507,
+   "volume": 149,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 1401,
+   "volume": 141,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 1303,
+   "volume": 133,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 1212,
+   "volume": 125,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 1127,
+   "volume": 118,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 1048,
+   "volume": 111,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 975,
+   "volume": 104,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 907,
+   "volume": 97,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 843,
+   "volume": 90,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 784,
+   "volume": 83,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 729,
+   "volume": 76,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 678,
+   "volume": 70,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 631,
+   "volume": 64,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 587,
+   "volume": 58,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 546,
+   "volume": 52,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 507,
+   "volume": 47,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 472,
+   "volume": 41,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 439,
+   "volume": 36,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 408,
+   "volume": 31,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 380,
+   "volume": 27,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 353,
+   "volume": 22,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 328,
+   "volume": 18,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 305,
+   "volume": 14,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 284,
+   "volume": 11,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 264,
+   "volume": 8,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 246,
+   "volume": 5,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 228,
+   "volume": 2,
+   "pulse": 128,
+   "wave": 128,
+   "gate": true
+  },
+  {
+   "freq": 212,
+   "volume": 1,
+   "pulse": 128,
+   "wave": 128,
+   "gate": false
+  }
+ ]
+}

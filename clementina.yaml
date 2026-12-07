@@ -1,0 +1,138 @@
+format: clementina-project
+version: 1
+name: Quarkfall
+target:
+  machine: clementina-6502
+  phi2Hz: 4000000 # the game runs at 4 MHz
+assets:
+  palettes:
+    - assets/palettes/accent.palette.json
+    - assets/palettes/blue.palette.json
+    - assets/palettes/core.palette.json
+    - assets/palettes/crystal.palette.json
+    - assets/palettes/cyan.palette.json
+    - assets/palettes/fx.palette.json
+    - assets/palettes/green.palette.json
+    - assets/palettes/nebula.palette.json
+    - assets/palettes/orange.palette.json
+    - assets/palettes/panel.palette.json
+    - assets/palettes/purple.palette.json
+    - assets/palettes/red.palette.json
+    - assets/palettes/ship.palette.json
+    - assets/palettes/space.palette.json
+    - assets/palettes/text.palette.json
+    - assets/palettes/yellow.palette.json
+  paletteConfigs:
+    - assets/palette-configs/main.palette-config.json
+  tilesets:
+    - assets/tilesets/logo.tileset.json
+    - assets/tilesets/space.tileset.json
+    - assets/tilesets/sprites.tileset.json
+    - assets/tilesets/ui.tileset.json
+    - assets/tilesets/zone1.tileset.json
+    - assets/tilesets/zone2.tileset.json
+    - assets/tilesets/zone3.tileset.json
+  backgrounds:
+    - assets/backgrounds/stars.background.json
+  overlays:
+    - assets/overlays/ending.overlay.json
+    - assets/overlays/hud.overlay.json
+    - assets/overlays/title.overlay.json
+  shapes: []
+  animations: []
+  instruments:
+    - assets/instruments/arp.instrument.json
+    - assets/instruments/bass-pulse.instrument.json
+    - assets/instruments/bass.instrument.json
+    - assets/instruments/bell.instrument.json
+    - assets/instruments/crash.instrument.json
+    - assets/instruments/hat.instrument.json
+    - assets/instruments/kick.instrument.json
+    - assets/instruments/lament.instrument.json
+    - assets/instruments/lead-thin.instrument.json
+    - assets/instruments/lead.instrument.json
+    - assets/instruments/open-hat.instrument.json
+    - assets/instruments/saw-arp.instrument.json
+    - assets/instruments/saw-pad.instrument.json
+    - assets/instruments/snare.instrument.json
+    - assets/instruments/square.instrument.json
+    - assets/instruments/stab.instrument.json
+    - assets/instruments/tom.instrument.json
+  sounds:
+    - assets/sounds/clear.sound.json
+    - assets/sounds/explode.sound.json
+    - assets/sounds/move.sound.json
+    - assets/sounds/shoot.sound.json
+    - assets/sounds/start.sound.json
+    - assets/sounds/stick.sound.json
+    - assets/sounds/warn.sound.json
+  songs:
+    - assets/songs/clear.song.json
+    - assets/songs/ending.song.json
+    - assets/songs/gameover.song.json
+    - assets/songs/stage1.song.json
+    - assets/songs/stage2.song.json
+    - assets/songs/stage3.song.json
+    - assets/songs/title.song.json
+build:
+  outputDirectory: build
+  assembly:
+    sources:
+      - src/main.s
+      - src/levels.s
+    linkerConfig: link.cfg
+    outputName: quark
+    loadAddress: $1800
+    entrySymbol: game_start
+    banks:
+      - bank: 1
+        memory: BANK1
+  assets:
+    folder: ASSETS
+    slots:
+      - {name: palmain, mia: $14000, size: $100}
+      - {name: ovtitle, mia: $14100, size: $800}
+      - {name: ovhud, mia: $14900, size: $800}
+      - {name: ovending, mia: $15100, size: $800}
+      - {name: stars, mia: $15900, size: $1000}
+      - {name: songtitle, mia: $17000, size: $3000}
+      - {name: songstage1, mia: $1A000, size: $3000}
+      - {name: songstage2, mia: $1D000, size: $3000}
+      - {name: songstage3, mia: $20000, size: $3000}
+      - {name: songclear, mia: $23000, size: $3000}
+      - {name: songgameover, mia: $26000, size: $3000}
+      - {name: songending, mia: $29000, size: $3000}
+      - {name: sfxclear, mia: $2C000, size: $400}
+      - {name: sfxexplode, mia: $2C400, size: $400}
+      - {name: sfxmove, mia: $2C800, size: $400}
+      - {name: sfxshoot, mia: $2CC00, size: $400}
+      - {name: sfxstart, mia: $2D000, size: $400}
+      - {name: sfxstick, mia: $2D400, size: $400}
+      - {name: sfxwarn, mia: $2D800, size: $400}
+    include:
+      - {kind: paletteConfig, id: palette-config:main, slot: palmain}
+      - {kind: tileset, id: tileset:logo, slot: chr1}
+      - {kind: tileset, id: tileset:space, slot: chr3}
+      - {kind: tileset, id: tileset:sprites, slot: chr4}
+      - {kind: tileset, id: tileset:ui, slot: chr0}
+      - {kind: tileset, id: tileset:zone1, slot: chr2}
+      - {kind: tileset, id: tileset:zone2, slot: chr5}
+      - {kind: tileset, id: tileset:zone3, slot: chr6}
+      - {kind: overlay, id: overlay:ending, slot: ovending}
+      - {kind: overlay, id: overlay:hud, slot: ovhud}
+      - {kind: overlay, id: overlay:title, slot: ovtitle}
+      - {kind: background, id: background:stars, slot: stars}
+      - {kind: song, id: song:title, slot: songtitle}
+      - {kind: song, id: song:stage1, slot: songstage1}
+      - {kind: song, id: song:stage2, slot: songstage2}
+      - {kind: song, id: song:stage3, slot: songstage3}
+      - {kind: song, id: song:clear, slot: songclear}
+      - {kind: song, id: song:gameover, slot: songgameover}
+      - {kind: song, id: song:ending, slot: songending}
+      - {kind: sound, id: sound:clear, slot: sfxclear}
+      - {kind: sound, id: sound:explode, slot: sfxexplode}
+      - {kind: sound, id: sound:move, slot: sfxmove}
+      - {kind: sound, id: sound:shoot, slot: sfxshoot}
+      - {kind: sound, id: sound:start, slot: sfxstart}
+      - {kind: sound, id: sound:stick, slot: sfxstick}
+      - {kind: sound, id: sound:warn, slot: sfxwarn}
